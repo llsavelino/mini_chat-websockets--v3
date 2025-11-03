@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; max-width: 900px; margin: 20px auto; }
+    
+    #log { border:1px solid #ccc; padding:10px; height: 400px; overflow:auto; background:#fafafa; }
+
+    #controls { margin-top: 8px; }
+    
+    .msg { margin: 6px 0; }
+    
+    .system { color: #666; font-style: italic; 
+}

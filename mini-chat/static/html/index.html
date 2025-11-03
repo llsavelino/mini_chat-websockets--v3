@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Chat WebSocket - Demo</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <h1>Chat WebSocket (demo)</h1>
+  <label>Seu ID: <input id="userid" placeholder="nome ou id" /></label>
+  <label> Sala: <input id="room" placeholder="opcional" /></label>
+  <button id="connect">Conectar</button>
+  <button id="disconnect" disabled>Desconectar</button>
+
+  <div id="log"></div>
+
+  <div id="controls">
+    <input id="text" style="width:70%" placeholder="Mensagem..." />
+    <button id="send">Enviar</button>
+    <button id="joinRoom">Entrar Sala</button>
+    <button id="leaveRoom">Sair Sala</button>
+  </div>
+
+  <script src="/js/script.js"> </script>
+</body>
+</html>
